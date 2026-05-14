@@ -3,7 +3,7 @@ from flask import Flask, render_template, request
 app = Flask(__name__)
 
 def check_phishing(url):
-    score = 0
+    score = 0git 
 
     # Rule 1: HTTPS check
     if not url.startswith("https"):
